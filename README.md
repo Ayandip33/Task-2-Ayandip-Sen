@@ -123,12 +123,4 @@ python iris_classification.py
 
 **Ayandip Sen**  
 B.Tech, VIT Chennai | Batch 2026  
-DecodeLabs AI Internship Programme  
 📧 ayandip.sen2024@vitstudent.ac.in
-
----
-
-## 🏢 About DecodeLabs
-
-DecodeLabs is an AI internship platform based in Greater Lucknow, India.  
-🌐 [www.decodelabs.tech](https://www.decodelabs.tech) | 📧 decodelabs.tech@gmail.com
